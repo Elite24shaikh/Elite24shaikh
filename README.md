@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m Abdullah — a Founder, Product Builder, Developer and Designer from Mumbai.<br><br>I build digital products, startups and developer communities at the intersection of technology, product thinking and design.<br><br>Currently building Lixta Network, Ex Co-founder of Komunity,  while working across product strategy, UI/UX, frontend engineering, AI integrations and community building.<br><br>I enjoy taking ideas from zero to one.
+I’m Abdullah , a Founder, Product Builder, Developer and Designer from Mumbai.<br><br>I build digital products, startups and developer communities at the intersection of technology, product thinking and design.<br><br>Currently building Lixta Network, Ex Co-founder of Komunity,  while working across product strategy, UI/UX, frontend engineering, AI integrations and community building.<br><br>I enjoy taking ideas from zero to one.
 
 
 ## 🌐 Socials:
